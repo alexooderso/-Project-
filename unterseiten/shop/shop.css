@@ -1,0 +1,241 @@
+* {
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+}
+
+body.ligh-mode {
+    background-color: #F5F7FA;
+}
+
+body.dark-mode {
+    background-color: #1e1e1e;
+    color: #FFF;
+}
+
+.header {
+    background-color: #1F2E54;
+}
+
+nav a {
+    color: #F5F7FA;
+    text-decoration: none;
+}
+
+nav {
+    font-size: 1.25rem;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    padding: 20px;
+    font-weight: bold;
+}
+
+
+#modeToggle {
+    top: 24.5rem;
+    right: 1rem;
+    padding: 0.5rem 1rem;
+    font-weight: bold;
+    border-radius: 8px;
+    background-color: #2196F3;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+h1 {
+    color: black;
+    text-align: center;
+}
+
+body.dark-mode h1 {
+    color: white;
+}
+
+.product-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 2rem;
+}
+
+.product-card {
+    background-color: #f5f7fa;
+    padding: 1.5rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+    max-width: 350px;
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+
+#christmas-card { 
+    background: radial-gradient(circle at 30% 20%, #2c0000 0%, #d1001f 35%, #7a0012 75%, #3b0008 100%),
+                linear-gradient(135deg, #ffdf8b33 0%, #ffffff00 60%);
+    background-blend-mode: screen, normal;
+    background-position: 200% 200%;
+    animation: christmasBG 6s ease-in-out infinite;
+    position: relative;
+    overflow: visible;
+}
+
+.hat {
+    position: absolute;
+    top: -40px;
+    left: -40px;
+    transform: rotate(-20deg);
+    pointer-events: none;
+    width: 90px;
+    height: auto;
+    display: block;
+}
+
+#hat {
+    width: 90px;
+}
+
+.salesLabel {
+    position: absolute;
+    top: 10px;
+    right: -80px;
+    background-color:#c70101;
+    padding: 10px;
+    border-bottom-left-radius: 24px;
+    border-bottom-right-radius: 24px;
+    border-top-right-radius: 24px;
+    font-weight: bold;
+    font-size: 2rem;
+    border: dotted;
+    transform-origin: top center;
+    animation: fade 4s ease infinite;
+}
+
+@keyframes fade {
+    0% {
+        transform: rotate(35deg) rotate(-1.5deg);
+    }   
+    50% {
+        transform: rotate(35deg) rotate(1.5deg);
+    }
+    100% {
+        transform: rotate(35deg) rotate(-1.5deg);
+    }
+}
+
+#point {
+    position: absolute;
+    border-radius: 12px;
+    border: solid 1px white;
+    padding: 15px 2px;
+    transform: scale(0.4);
+    top: -15px;
+    right: -12px;
+    z-index: 3;
+    background-color: white;
+    width: 2rem;
+    border-radius: 50%;
+}
+
+#christPack {
+    background: linear-gradient(90deg, rgb(0, 255, 238), rgb(224, 204, 21),  rgb(224, 204, 21));
+    background-size: 300% 100%;
+    color: transparent;
+    -webkit-background-clip: text;
+    animation: christmasGradient ease-in-out 6s infinite;
+}
+
+@keyframes christmasGradient {
+    0% {
+        background-position: 0% 0%;
+    }
+    50% {
+        background-position: 100% 0%;
+    }
+    100% {
+        background-position: 0% 0%;
+    }
+}
+
+
+@keyframes christmasBG {
+    0% {
+    background-position: 100% 100%, 150% 150%;
+    }
+    50% {
+    background-position: 120% 120%, 180% 180%;
+    }
+    100% {
+    background-position: 100% 100%, 150% 150%;
+    }
+}
+
+body.dark-mode .product-card {
+    background-color: #333232;
+    color: white;
+}
+
+.product-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.product-card:hover {
+    transform: scale(1.03);
+}
+
+.features {
+    text-align: left;
+    padding: 0;
+    margin: 1rem 0;
+    list-style: none;
+}
+
+.buy-btn {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.25rem 0.5rem;
+    background-color: #00aeef;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.2 ease;
+    font-size: 0.75rem;
+
+}
+
+.buy-btn:hover {
+    background-color: #007ab8;
+}
+
+.add-to-cart {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.75rem 1.5rem;
+    background-color: #00aeef;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.2 ease;
+    border: None;
+    font-size: 1rem;
+}
+
+.add-to-cart:hover {
+    cursor: pointer;
+}
+
+.warenkorb {
+    margin-top: -3px;
+    position: relative;
+}
+
+#allInc{
+    font-weight: bold;
+    font-size: 1.2rem;
+}

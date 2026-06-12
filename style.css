@@ -1,0 +1,272 @@
+* {
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    opacity: 1;
+    animation: load 0.25s ease-in-out;
+}
+
+@keyframes load {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+    
+}
+
+body.ligh-mode {
+    background-color: #F5F7FA;
+}
+
+body.dark-mode {
+    background-color: #1e1e1e;
+    color: #FFF;
+}
+
+.header {
+    background-color: #1F2E54;
+}
+
+nav a {
+    color: #F5F7FA;
+    text-decoration: none;
+}
+
+nav {
+    font-size: 1.25rem;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    padding: 20px;
+    font-weight: bold;
+}
+
+#header-grid {
+    display: grid;
+    grid-template-areas:
+    "eins zwei";
+    gap: 5rem;
+    padding: 20px;
+    margin: 0 auto;
+    justify-content: space-evenly;
+    color: white;
+}
+
+#header-01 {
+    grid-area: eins;
+    font-size: 1.5rem
+}
+
+#header-02 {
+    grid-area: zwei;
+    display: none;
+}
+
+#b1 {
+    color: white;
+    background-color: #2f75d6;
+    border: none;
+    width: 12.5rem;
+    font-size: 1.5rem;
+    border-radius: 5px;
+    margin: 0 2.5%;
+    padding: 0.5rem;
+    margin-top: -2.5rem;
+}
+
+#span1 {
+    margin-top: -2.5rem;
+    font-size: 1.5rem;
+}
+
+.body-01 {
+    padding-top: 5rem;
+}
+
+h2 {
+    font-size: 2.75rem;
+    padding-left: 5vw;
+}
+
+.grid-systeme {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 1rem;
+    margin-top: 2vh;
+}
+
+#bild1 {
+    width: 10rem;
+    border-radius: 10px;
+}
+
+#bild2 {
+    font-size: 6.5rem;
+}
+
+#grid-sys-1, #grid-sys-2, #grid-sys-3, #grid-sys-4 {
+    background-color: #F5F7FA;
+    flex: 1 1 200px;
+    max-width: 250px;
+    color: black;
+    padding: 2rem;
+    text-align: center;
+    border-radius: 12px;
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+body.dark-mode #grid-sys-1, body.dark-mode #grid-sys-2, body.dark-mode #grid-sys-3, body.dark-mode #grid-sys-4 {
+    background-color: #2A2a2a;
+}
+
+body.dark-mode #grid-sys-1:hover, body.dark-mode #grid-sys-2:hover, body.dark-mode #grid-sys-3:hover, body.dark-mode #grid-sys-4:hover {
+    background-color: rgb(84, 0, 0);
+}
+
+#grid-sys-1:hover, #grid-sys-2:hover, #grid-sys-3:hover, #grid-sys-4:hover {
+    background-color: #3A8DFF;
+    cursor: pointer;
+    transform: scale(1.05);
+    transition: 0.2s ease-in-out;
+}
+
+.slider {
+    margin: 5rem auto;
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+}
+
+.slides {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.slide {
+    min-width: 100%;
+    background-color: #F5F7FA;
+    color: black;
+    font-size: 1.5rem;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+    transition: 0.25s ease-in-out;
+}
+
+body.dark-mode .slide {
+    background-color: #2a2a2a;
+}
+
+body.dark-mode .slide:hover {
+        background-color: rgb(84, 0, 0);
+        cursor: pointer;
+}
+
+.slide:hover {
+        background-color: #3A8DFF;
+        cursor: pointer;
+}
+
+.slide.active {
+    display: flex;
+}
+
+.slide img {
+    width: auto;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 2rem;
+    background: rgba(0,0,0,.3);
+    color: white;
+    border: none;
+    padding: 0.5rem;
+    z-index: 1;
+}
+
+.arrow.left {
+    left: 10px;
+}
+
+.arrow.right {
+    right: 10px;
+}
+
+.dots {
+    text-align: center;
+    padding: 10px;
+}
+
+.dot {
+    height: 12px;
+    width: 12px;
+    margin: 0 5px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.dot.active {
+    background-color: #3a8dff;
+}
+
+#modeToggle {
+    position: absolute;
+    top: 22.25rem;
+    right: 1rem;
+    font-size: 1.75rem;
+    padding: 0.5rem 1rem;
+    font-weight: bold;
+    border-radius: 8px;
+    background-color: #2196F3;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.logo-one {
+    font-family: 'Courier New', monospace;
+    margin-top: 1rem;
+    font-size: 7.5rem;
+    color: #00AEEF;
+    font-weight: bold;
+    background-color: #075494;
+    width: 12.5rem; 
+    height: 7.5rem; 
+    text-align: center;
+    border: solid 1px #2196F3;
+    border-radius: 12px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 20px #2196F3;
+}
+
+.logo-one .highlight {
+    color: #007acc;
+}
+
+@media screen and (max-width: 861px) {
+    #modeToggle {
+        top: 26rem;
+    }
+}

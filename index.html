@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>"<>"</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+</head>
+<body>
+    <div class="header">
+    <nav>
+        <span><a href="#" style="text-decoration: underline;">Home</a></span>
+        <span><a href="./unterseiten/shop/shop.html">Shop</a></span>
+        <span><a href="./unterseiten/ueberuns/ueberuns.html">Über uns</a></span>
+        <span><a href="./unterseiten/team/team.html">Unser Team</a></span>
+        <span><a href="./unterseiten/performance/index.html">Leistungen</a></span>
+        <span><a href="#">Kontakt</a></span>
+        <span><a href="#">FAQs</a></span>
+        <button id="modeToggle">Dark Mode</button>
+    </nav>
+        <div id="header-grid">
+            <div id="header-01"><h1>Professionelle Websites, <br> mit einem Fast Support</h1></div>
+            <div id="header-02"><img src="./img/Screenshot 2025-07-02 232005.png" alt="Website img" style="width: 12.5rem; border-radius: 10px"></div>
+            <div class="logo logo-one">&lt;<span class="highlight">/</span>&gt;</div>  
+            <span id="span1">Wir entwickeln und verkaufen hochwertige Websiten für jede Branche.</span>
+            <br>
+            <button id="b1">Jetzt entdecken</button>
+        </div>
+    </div>
+    <div class="body-01">
+        <h2>Top Kategorien</h2>
+        <div class="grid-systeme">
+            <div id="grid-sys-1">
+                <img id="bild1" src="./img/Screenshot 2025-07-02 232005.png" alt="Website">
+                <p>Websites</p>
+            </div>
+            <div id="grid-sys-2">
+               <!-- <img id="bild2" src="./img/einkaufswagen.png" alt="einkaufswagen">--> <span id="bild2">🛒</span> <!-- Einkaufswagen hinzufügen!!! weil der screenshot kake aussieht -->
+                <p>Onlineshops</p><br>
+            </div>
+            <div id="grid-sys-3">
+                <img id="bild1" src="./img/Screenshot 2025-07-02 232005.png" alt="website img">
+                <p>Landingpages</p>
+            </div>
+            <div id="grid-sys-4">
+                <img id="bild1" src="./img/Screenshot 2025-07-02 232005.png" alt="">
+                <p>Blog Websites</p>
+            </div>
+        </div>
+
+        <div class="slider">
+            <div class="slides">
+                <div class="slide active"><img src="./img/Screenshot 2025-07-02 232005.png" alt="Kunden Website"></div>
+                <div class="slide"><img src="./img/Screenshot 2025-07-02 232005.png" alt="Kunden Website"></div>
+                <!-- <div class="slide"><img src="./img/einkaufswagen.png" alt=""></div> <!--> <div class="slide" style="font-size: 22.5rem;">🛒</div>
+            </div>
+            <button class="arrow left" onclick="prevSlide()">←</button>
+            <button class="arrow right" onclick="nextSlide()">→</button>
+
+            <div class="dots">
+                <span onclick="goToSlide(0)" class="dot active"></span>
+                <span onclick="goToSlide(1)" class="dot"></span>
+                <span onclick="goToSlide(2)" class="dot"></span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

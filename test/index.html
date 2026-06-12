@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Warenkorb</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Dein Warenkorb</h1>
+    <a href="index.html">⬅ Zurück zum Shop</a>
+  </header>
+
+  <main>
+    <div id="cart-container"></div>
+  </main>
+
+  <script>
+    const cartContainer = document.getElementById('cart-container');
+    const cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+    if (cart.length === 0) {
+      cartContainer.innerHTML = "<p>Dein Warenkorb ist leer.</p>";
+    } else {
+      let total = 0;
+      cartContainer.innerHTML = `
+        <table>
+          <tr>
+            <th>Produkt</th>
+            <th>Menge</th>
+            <th>Preis</th>
+            <th>Gesamt</th>
+          </tr>
+          ${cart.map(item => {
+            const itemTotal = item.price * item.quantity;
+            total += itemTotal;
+            return `
+              <tr>
+                <td>${item.name}</td>
+                <td>${item.quantity}</td>
+                <td>${item.price.toFixed(2)} €</td>
+                <td>${itemTotal.toFixed(2)} €</td>
+              </tr>
+            `;
+          }).join('')}
+          <tr>
+            <td colspan="3"><strong>Gesamtsumme:</strong></td>
+            <td><strong>${total.toFixed(2)} €</strong></td>
+          </tr>
+        </table>
+        <button onclick="checkout()">Zur Kasse</button>
+      `;
+    }
+
+    function checkout() {
+      alert("Bestellung abgeschickt!");
+      localStorage.removeItem('cart');
+      location.reload();
+    }
+  </script>
+</body>
+</html>

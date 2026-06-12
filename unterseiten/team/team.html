@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><></title>
+    <link rel="stylesheet" href="./team.css">
+    <script src="./team.js" defer></script>
+</head>
+<body>
+    <div id="bg-img">
+    <div class="header">
+    <nav>
+        <span><a href="../../index.html">Home</a></span>
+        <span><a href="../shop/shop.html">Shop</a></span>
+        <span><a href="../ueberuns/ueberuns.html">Über uns</a></span>
+        <span><a href="#" style="text-decoration: underline;">Unser Team</a></span>
+        <span><a href="../performance/index.html">Leistungen</a></span>
+        <span><a href="#">Kontakt</a></span>
+        <span><a href="#">FAQs</a></span>
+        <button id="modeToggle">Dark Mode</button>
+    </nav>
+    </div>
+    
+    <div id="team-structure" class="team-structure">
+        <h1>Unsere Teamstruktur</h1>
+
+        <div id="Head" class="Head">
+            <h2 id="head2" class="head2">Head</h2>
+            <div id="head-member">
+            </div>
+        </div>
+
+        
+        <div id="Projektleitung" class="Projektleitung">
+            <h2 id="plhead" class="plhead">Projektleitung</h2>
+            <div id="pl-member">
+            </div>
+        </div>
+
+        
+
+        <div id="Teamleitung" class="teamleitung">
+            <h2 id="tlhead2" class="tlhead">Teamleitung</h2>
+            <div id="tl-member">
+                    
+            </div>
+        </div>
+
+        <div id="Developerabteilung" class="developer">
+            <h2 id="devhead2" class="devhead2">Development</h2>
+            <div id="dev-member">
+
+            </div>
+        </div>
+    </div>
+
+    <div id="editMenu">
+        <h4>⚙️Config</h1>
+            <div id="config-table">
+                <p id="plus">+</p>
+                <p id="tag">Add User to Group</p>
+                <select id="add">
+                    <option value="Head">Head</option>
+                    <option value="Projektleitung">Projektleitung</option>
+                    <option value="Teamleitung">Teamleitung</option>
+                    <option value="Developerabteilung">Development</option>
+                </select>
+                <br>
+                <div id="text-eingabe">
+                    <input id="addUserName" type="text" placeholder="Name...">
+                </div>
+                <div id="addUser" onclick="addUserToGroup(document.getElementById('add').value, document.getElementById('addUserName').value)">
+                    Add User
+                </div>
+                <p id="minus">-</p>
+                <p id="tag">Remove User from Group</p>
+
+               <select id="remove" aria-placeholder="nothing">
+
+                </select>
+                <div id="removeUser" onclick="removeUserFromGroup(document.getElementById('remove').value)">
+                    Remove User
+                </div>
+            </div>
+    </div>
+
+    <div id="editHead" onclick="editMode()">⚙️</div>
+    </div>
+
+    <!-- snow content only enable on snowy time !!-->
+    <canvas id="snowflakes"></canvas>
+    <div id="snowOnOff" onclick="toggleSnow()">❄️</div>
+    <!--snowy content ende-->
+</body>
+</html>
